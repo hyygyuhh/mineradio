@@ -516,6 +516,8 @@ tr:last-child td { border-bottom: none; }
   text-decoration: none;
 }
 .foot-links a:hover { color: var(--ink); }
+.foot-legal a { color: inherit; text-decoration: none; }
+.foot-legal a:hover { color: var(--ink); }
 .foot-mail {
   color: var(--muted);
   font-size: 13px;

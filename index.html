@@ -3,14 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mineradio 免费开源音乐播放器 - 多端下载</title>
-<meta name="description" content="Mineradio 免费下载开源音乐播放器：Windows / Mac / Android / 鸿蒙 / iPhone·iPad TestFlight / 网页版。聚合网易云、QQ、酷狗、Spotify，封面粒子可视化与桌面歌词。认准 mineradio.cn 官方入口获取安装包与测试邀请。">
-<meta name="keywords" content="Mineradio,Mineradio下载,开源音乐播放器,免费音乐播放器,可视化音乐播放器">
+<meta name="renderer" content="webkit">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+<meta name="applicable-device" content="pc,mobile">
+<meta http-equiv="Cache-Control" content="no-transform">
+<title>Mineradio 音乐播放器 - 沉浸式可视化开源播放器</title>
+<meta name="description" content="Mineradio 是一款专注沉浸式视听体验的开源音乐播放器，支持粒子光影、全屏歌词舞台、桌面歌词、歌单同步与本地音乐导入。软件功能免费使用；第三方音乐平台的曲目播放与音质权限，以对应平台及个人账号的授权情况为准。">
+<meta name="keywords" content="Mineradio,Mineradio音乐播放器,可视化音乐播放器,开源音乐播放器">
 <meta name="author" content="Mineradio (XxHuber)">
 <link rel="canonical" href="https://mineradio.cn/">
 <meta name="theme-color" content="#02030a">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-<meta name="dateUpdate" content="2026-12-12">
+<meta name="dateUpdate" content="2026-12-25">
 <meta name="application-name" content="Mineradio">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -23,17 +27,17 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Mineradio">
 <meta property="og:locale" content="zh_CN">
-<meta property="og:title" content="Mineradio 免费开源音乐播放器 - 多端下载">
-<meta property="og:description" content="免费开源多平台音乐播放器：Windows / Mac / Android / 鸿蒙 / 网页版。聚合搜索与粒子可视化，立即下载。">
+<meta property="og:title" content="Mineradio 音乐播放器 - 沉浸式可视化开源播放器">
+<meta property="og:description" content="专注沉浸式视听体验的开源音乐播放器：粒子光影、全屏歌词、桌面歌词、歌单同步与本地音乐导入。">
 <meta property="og:url" content="https://mineradio.cn/">
 <meta property="og:image" content="https://mineradio.cn/images/og-cover.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Mineradio - 免费开源音乐播放器下载">
+<meta property="og:image:alt" content="Mineradio 沉浸式可视化开源音乐播放器">
 <meta property="og:image:type" content="image/jpeg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Mineradio 免费开源音乐播放器 - 多端下载">
-<meta name="twitter:description" content="免费开源多平台音乐播放器：Windows / Mac / Android / 网页版。聚合搜索与粒子可视化，立即下载。">
+<meta name="twitter:title" content="Mineradio 音乐播放器 - 沉浸式可视化开源播放器">
+<meta name="twitter:description" content="专注沉浸式视听体验的开源音乐播放器：粒子光影、全屏歌词、桌面歌词、歌单同步与本地音乐导入。">
 <meta name="twitter:image" content="https://mineradio.cn/images/og-cover.jpg">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -60,7 +64,7 @@
   "name": "Mineradio",
   "applicationCategory": "MusicApplication",
   "operatingSystem": "Windows, macOS, Android, HarmonyOS, iOS, iPadOS, Web",
-  "description": "Mineradio - 免费开源多平台音乐播放器，支持 Windows、macOS、Android、鸿蒙、iPhone / iPad（TestFlight）与网页版。聚合搜索网易云、QQ音乐、酷狗、Spotify，封面粒子可视化、桌面歌词与手势控制。可在 mineradio.cn 免费下载。",
+  "description": "Mineradio 是一款开源的可视化音乐播放器，支持 Windows、macOS、Android、鸿蒙、iPhone / iPad（TestFlight）与网页版。提供粒子光影、全屏歌词、桌面歌词、歌单同步与本地音乐导入；软件功能免费，第三方平台曲目与音质以账号授权为准。",
   "url": "https://mineradio.cn",
   "downloadUrl": "https://mineradio.cn/download.html",
   "offers": {
@@ -70,12 +74,12 @@
   },
   "softwareVersion": "2.2.0",
   "featureList": [
-    "聚合搜索（网易云、QQ音乐、酷狗、Spotify 等）",
+    "登录个人账号同步歌单与收藏",
+    "本地音乐导入与本地歌单",
     "封面粒子可视化",
-    "桌面歌词与手势控制",
+    "全屏歌词舞台与桌面歌词",
     "多平台支持（Windows、macOS、Android、鸿蒙、iOS、Web）",
-    "免费开源无广告",
-    "本地音乐播放",
+    "开源、无广告",
     "可视化音乐播放器"
   ]
 }
@@ -87,66 +91,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Mineradio 是免费的吗？",
+      "name": "Mineradio 音乐播放器是什么？完全免费吗？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "是的，Mineradio 是完全免费且开源的音乐播放器，没有任何付费功能或广告。"
+        "text": "Mineradio 是一款开源的可视化音乐播放器，把粒子光影、歌词舞台与音乐播放结合起来。软件功能完全免费；第三方音乐平台的曲目播放与音质权限，以对应平台及个人账号的授权情况为准。"
       }
     },
     {
       "@type": "Question",
-      "name": "Mineradio 支持哪些平台？",
+      "name": "怎么同步其他音乐平台的歌单？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Mineradio 支持 Windows 10/11、macOS（Apple芯片和Intel）、Android 8.0+、鸿蒙版 v2.2.2、iPhone / iPad（TestFlight 测试版，需 iOS / iPadOS 17.0+）以及网页版（Web）。"
+        "text": "在软件内选择对应音乐平台，使用自己的账号登录。登录成功后即可同步个人歌单与收藏曲目，原有收藏无需逐首重新添加。"
       }
     },
     {
       "@type": "Question",
-      "name": "Mineradio 支持哪些音乐源？",
+      "name": "Mineradio 能播放本地音乐吗？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Mineradio 支持聚合搜索网易云音乐、QQ音乐、酷狗音乐、Spotify 等多个音乐平台。"
+        "text": "支持。Mineradio 可以导入本地音乐文件，管理本地歌单，并与平台歌单一起播放。"
       }
     },
     {
       "@type": "Question",
-      "name": "Mac 用户怎么选择 Apple芯片版还是 Intel版？",
+      "name": "Mineradio 支持哪些系统和平台？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "本站会自动检测你的 Mac 芯片架构（Apple Silicon 或 Intel），并推荐对应的安装包。如果检测失败，默认推荐 Intel 版本（通过 Rosetta 2 也可在 Apple芯片上运行）。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Mineradio 有哪些特色功能？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Mineradio 的特色功能包括：聚合搜索多平台音乐、封面粒子可视化、桌面歌词与手势控制、多平台同步支持。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Mineradio 安卓版怎么下载？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "在 mineradio.cn 点击 Android 下载按钮，选择下载源（夸克网盘/百度网盘），下载 APK 安装包后直接安装即可。支持 Android 8.0 及以上。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Mineradio Mac 版下载哪个版本？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "本站会自动检测你的 Mac 芯片架构。Apple 芯片（M1/M2/M3/M4）推荐 arm64 版本，Intel 芯片推荐 x64 版本。如果检测失败，默认提供 Intel 版本，通过 Rosetta 2 也可在 Apple 芯片 Mac 上运行。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Mineradio 网站入口在哪？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Mineradio 网站地址是 https://mineradio.cn，在浏览器中输入 mineradio.cn 即可直接访问，无需通过搜索引擎查找。"
+        "text": "支持 Windows 10/11、macOS（Apple 芯片与 Intel）、Android 8.0+、鸿蒙版、iPhone / iPad（TestFlight 测试版，iOS / iPadOS 17.0+）以及网页版。"
       }
     },
     {
@@ -154,87 +126,15 @@
       "name": "Mineradio 下载入口在哪？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "访问 mineradio.cn 后，页面顶部和底部均有下载入口按钮，点击即可进入下载页面。支持夸克网盘、百度网盘、蓝奏云等多个下载源，可自行选择最快的下载方式。"
+        "text": "打开 https://mineradio.cn/download.html，按系统选择官方提供的下载源；iPhone / iPad 测试版通过 TestFlight 邀请加入。"
       }
     },
     {
       "@type": "Question",
-      "name": "Mineradio 有苹果版吗？",
+      "name": "Mineradio 有歌词和可视化功能吗？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "有。Mineradio 支持 macOS（Apple 芯片和 Intel，v2.2.0），以及 iPhone / iPad 的 TestFlight 测试版（需 iOS / iPadOS 17.0+）。也可通过网页版在 Safari 等浏览器中使用。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Mineradio 可以免费听歌吗？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "可以。Mineradio 是一款完全免费、开源、无广告的音乐播放器，可以免费听歌。支持聚合搜索网易云音乐、QQ音乐、酷狗音乐、Spotify 等多个平台，无需付费即可搜索和播放全网音乐。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Mineradio 是开源音乐下载器吗？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Mineradio 是一款开源音乐播放器，代码完全开源。它聚合搜索多个音乐平台，支持在线播放音乐。同时支持本地音乐文件播放，可作为本地音乐播放器使用。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Mineradio 有手机版吗？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "有。Android 版支持 8.0 及以上，版本 v2.2.0；鸿蒙版 v2.2.2，均可在本站下载。iPhone / iPad 已开放 TestFlight 测试（需 iOS / iPadOS 17.0+，邀请链接见下载页）。也可打开 https://mineradio.art/ 使用网页版。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Mineradio 有可视化音乐功能吗？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "有。Mineradio 的封面粒子可视化功能是其核心特色之一，专辑封面会化为粒子特效随音乐律动，提供沉浸式听歌体验。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Mineradio 和 LX Music（洛雪音乐）有什么区别？哪个好？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "LX Music 和 Mineradio 都是免费开源的音乐播放器，都支持多音源聚合搜索。主要区别在于：LX Music 更侧重音乐管理、歌单同步和快捷键等传统功能；Mineradio 更侧重视觉体验，提供封面粒子可视化、3D 歌单架、流体城市音域等沉浸式特效，并支持免下载的网页版。两者可以共存，喜欢视觉氛围感的用户推荐 Mineradio。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Mineradio 和 MusicFree 哪个好？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "MusicFree 是一款优秀的插件化开源播放器，在 Android 端体验出色；Mineradio 同样免费开源，优势在于粒子可视化、3D 歌单架等视觉特效，以及 Windows、macOS、网页版的跨平台体验。两者定位互补，看重视觉特效和氛围感选 Mineradio，看重插件化和 Android 体验选 MusicFree。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Mineradio 和 Listen1 有什么区别？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Listen1 是经典的开源跨平台音乐播放器，支持多平台歌单导入；Mineradio 在多音源聚合的基础上，增加了封面粒子可视化、3D 歌单架、流体城市等视觉特效，并提供网页版。如果喜欢有氛围感的视觉体验，Mineradio 是更好的选择。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "除了 LX Music 还有哪些开源音乐播放器？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "除了 LX Music，流行的开源音乐播放器还有 MusicFree、Listen1、Folia、BloomeeTunes、Mineradio 等。Mineradio 的特色是粒子可视化、3D 歌单架和网页版，适合追求视觉氛围感的用户。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Mineradio 和 Folia 有什么区别？哪个好？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Folia 和 Mineradio 都是侧重视觉体验的开源音乐播放器，但侧重点不同。Folia 以全屏沉浸式歌词动画为核心，支持 AI 生成动态配色主题，把听歌变成文字 PV 式体验，适合喜欢盯着歌词听歌的用户；Mineradio 则以封面粒子可视化、3D 歌单架、流体城市音域等粒子和 3D 视觉特效为核心，同时支持免下载的网页版。如果喜欢歌词文字动画选 Folia，如果喜欢粒子和 3D 视觉特效选 Mineradio。两者也可以搭配使用。"
+        "text": "有。Mineradio 提供封面粒子可视化、全屏歌词舞台、逐行歌词高亮、桌面悬浮歌词与自定义视觉控制台。"
       }
     }
   ]
@@ -297,7 +197,7 @@ html.mr-ready.mr-ready-quick #mr-boot{opacity:0;transform:scale(1.03);filter:blu
 <noscript>
 <main style="max-width:720px;margin:24px auto;padding:0 20px;font-family:sans-serif;line-height:1.75;color:#111">
   <h1>Mineradio</h1>
-  <p>Mineradio 是免费开源的多平台音乐播放器，域名唯一为 <strong>mineradio.cn</strong>。支持 Windows、macOS、Android、鸿蒙、iPhone / iPad（TestFlight）与网页版，聚合搜索网易云、QQ 音乐、酷狗、Spotify，并提供封面粒子可视化与桌面歌词。</p>
+  <p>Mineradio 是开源的可视化音乐播放器，域名唯一为 <strong>mineradio.cn</strong>。支持 Windows、macOS、Android、鸿蒙、iPhone / iPad（TestFlight）与网页版；可登录自己的音乐平台账号同步歌单与收藏，也可导入本地音乐，并提供封面粒子可视化与桌面歌词。</p>
   <p>请从官方入口获取安装包：<a href="/download.html">下载页</a> · <a href="/install.html">安装指南</a> · <a href="/features.html">功能介绍</a> · <a href="https://mineradio.art/">网页版</a>。勿使用其他仿冒站点的安装包。</p>
 </main>
 </noscript>
@@ -387,7 +287,7 @@ h2 span.inline-block.overflow-hidden{line-height:1.16 !important;padding-bottom:
     <div class="mr-nav-links">
       <a href="/features.html" data-i18n="nav_feat" style="color:#c9c9cf;transition:color .2s" style-hover="color:#ffffff">功能</a>
       <a class="mr-nav-extra" href="/changelog.html" style="color:#c9c9cf;transition:color .2s" style-hover="color:#ffffff">版本</a>
-      <a class="mr-nav-extra" href="/compare.html" style="color:#c9c9cf;transition:color .2s" style-hover="color:#ffffff">对比</a>
+      <a class="mr-nav-extra" href="/features.html" style="color:#c9c9cf;transition:color .2s" style-hover="color:#ffffff">功能</a>
       <a class="mr-nav-extra" href="#faq" style="color:#c9c9cf;transition:color .2s" style-hover="color:#ffffff">FAQ</a>
       <a class="mr-nav-extra" href="#praise" data-i18n="nav_praise" style="color:#c9c9cf;transition:color .2s" style-hover="color:#ffffff">评价</a>
       <a class="mr-nav-extra" href="https://github.com/XxHuberrr/Mineradio" target="_blank" rel="noreferrer" style="color:#c9c9cf;transition:color .2s" style-hover="color:#ffffff">GitHub</a>
@@ -435,8 +335,8 @@ h2 span.inline-block.overflow-hidden{line-height:1.16 !important;padding-bottom:
   </div>
 </section>
 
-<section id="features" data-screen-label="聚合搜索" style="padding:170px 24px 150px;max-width:1180px;margin:0 auto;text-align:center">
-  <div data-reveal="0"><x-import component-from-global-scope="MineradioDS.SectionHeading" eyebrow="{{ tSearchEye }}" title="{{ tSearchH }}" centered="{{ true }}" hint-size="100%,150px"><p>聚合搜索</p><h2>想听什么，一个搜索框</h2></x-import></div>
+<section id="features" data-screen-label="搜索与歌单" style="padding:170px 24px 150px;max-width:1180px;margin:0 auto;text-align:center">
+  <div data-reveal="0"><x-import component-from-global-scope="MineradioDS.SectionHeading" eyebrow="{{ tSearchEye }}" title="{{ tSearchH }}" centered="{{ true }}" hint-size="100%,150px"><p>搜索与歌单</p><h2>想听什么，一个搜索框</h2></x-import></div>
   <div data-reveal="1" style="display:flex;justify-content:center;margin-top:44px"><x-import component-from-global-scope="MineradioDS.SearchPill" placeholder="{{ tSearchPh }}" hint-size="560px,52px"></x-import></div>
 </section>
 
@@ -502,7 +402,7 @@ h2 span.inline-block.overflow-hidden{line-height:1.16 !important;padding-bottom:
   <div style="max-width:1180px;margin:0 auto;text-align:center">
     <div data-reveal="0"><x-import component-from-global-scope="MineradioDS.SectionHeading" eyebrow="{{ tDlEye }}" title="{{ tDlH }}" tone="light" centered="{{ true }}" hint-size="100%,150px"><p>免费下载</p><h2>下载 Mineradio。</h2></x-import></div>
     <p style="margin:18px 0 0;font-size:15px;font-weight:600;letter-spacing:.01em;color:rgba(17,17,19,.72)">Mineradio 下载安装 · Windows / Mac / Android / 鸿蒙 / iPhone · iPad / 网页版</p>
-    <p data-i18n="dl_sub" data-reveal="1" style="margin:10px 0 0;font-size:17px;line-height:1.7;color:rgba(17,17,19,.6)">桌面、手机、平板、浏览器，全部免费。</p>
+    <p data-i18n="dl_sub" data-reveal="1" style="margin:10px 0 0;font-size:17px;line-height:1.7;color:rgba(17,17,19,.6)">软件功能免费，桌面、手机、平板与浏览器多端可用。</p>
     <p style="margin:16px auto 0;max-width:640px;padding:12px 14px;border-radius:12px;background:rgba(17,17,19,.05);border:1px solid rgba(17,17,19,.08);font-size:13.5px;line-height:1.7;color:rgba(17,17,19,.62);text-align:left">当前提供 Windows / macOS / Android v2.2.0、鸿蒙版 v2.2.2，以及 iPhone / iPad TestFlight 测试版。完整入口见 <a href="/download.html" style="color:#111113;font-weight:700;border-bottom:1.5px solid #d8ec3f">下载专页</a>，安装排错见 <a href="/install.html" style="color:#111113;font-weight:700;border-bottom:1.5px solid #d8ec3f">安装指南</a>。</p>
     <div class="mr-dl-grid">
       <div data-reveal="0" data-dl-os="mac" style="min-width:0"><x-import component-from-global-scope="MineradioDS.GlareCard" class="h-full" hint-size="100%,210px">
@@ -555,7 +455,7 @@ h2 span.inline-block.overflow-hidden{line-height:1.16 !important;padding-bottom:
       </x-import></div>
     </div>
     <p data-i18n="dl_note" data-reveal="2" style="margin:22px 0 0;font-size:13px;color:rgba(17,17,19,.45)">鸿蒙版 v2.2.2 已开放；iPhone / iPad 测试版走 TestFlight；网页版可在浏览器直接打开。</p>
-    <p style="margin:18px 0 0;font-size:14px"><a href="/download.html" style="color:#111113;font-weight:700;border-bottom:1.5px solid #d8ec3f">打开完整下载页 →</a>　<a href="/install.html" style="color:#111113;font-weight:700;border-bottom:1.5px solid #d8ec3f">安装指南 →</a>　<a href="/compare.html" style="color:#111113;font-weight:700;border-bottom:1.5px solid #d8ec3f">和其他播放器对比 →</a></p>
+    <p style="margin:18px 0 0;font-size:14px"><a href="/download.html" style="color:#111113;font-weight:700;border-bottom:1.5px solid #d8ec3f">打开完整下载页 →</a>　<a href="/install.html" style="color:#111113;font-weight:700;border-bottom:1.5px solid #d8ec3f">安装指南 →</a></p>
   </div>
 </section>
 <div aria-hidden="true" style="height:180px;background:linear-gradient(180deg,#f6f6f7 0%,rgba(246,246,247,.35) 45%,rgba(246,246,247,0) 100%)"></div>
@@ -600,24 +500,32 @@ h2 span.inline-block.overflow-hidden{line-height:1.16 !important;padding-bottom:
   <p style="margin:0 0 36px;text-align:center;font-size:15px;line-height:1.7;color:#8e8e96">关于 Mineradio 下载、平台支持与开源说明</p>
   <div style="display:flex;flex-direction:column;gap:10px">
     <details style="background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:16px 20px">
-      <summary style="cursor:pointer;font-size:15.5px;font-weight:600;color:#f5f5f7">Mineradio 是免费的吗？</summary>
-      <p style="margin:12px 0 0;font-size:14.5px;line-height:1.8;color:#b9b9c0">是的，Mineradio 完全免费且开源，无付费功能、广告或内购，可聚合搜索网易云、QQ 音乐、酷狗、Spotify 等。</p>
+      <summary style="cursor:pointer;font-size:15.5px;font-weight:600;color:#f5f5f7">Mineradio 音乐播放器是什么？完全免费吗？</summary>
+      <p style="margin:12px 0 0;font-size:14.5px;line-height:1.8;color:#b9b9c0">Mineradio 是一款开源的可视化音乐播放器，把粒子光影、歌词舞台与音乐播放结合起来。软件功能完全免费；第三方音乐平台的曲目播放与音质权限，以对应平台及个人账号的授权情况为准。</p>
     </details>
     <details style="background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:16px 20px">
-      <summary style="cursor:pointer;font-size:15.5px;font-weight:600;color:#f5f5f7">支持哪些平台？</summary>
-      <p style="margin:12px 0 0;font-size:14.5px;line-height:1.8;color:#b9b9c0">支持 Windows 10/11、macOS（Apple 芯片与 Intel）、Android 8.0+、鸿蒙版 v2.2.2、iPhone / iPad（TestFlight 测试版，iOS / iPadOS 17.0+）以及网页版。可在 mineradio.cn 免费获取。</p>
+      <summary style="cursor:pointer;font-size:15.5px;font-weight:600;color:#f5f5f7">怎么同步其他音乐平台的歌单？</summary>
+      <p style="margin:12px 0 0;font-size:14.5px;line-height:1.8;color:#b9b9c0">在软件内选择对应音乐平台，使用自己的账号登录。登录成功后即可同步个人歌单与收藏曲目，原有收藏无需逐首重新添加。</p>
+    </details>
+    <details style="background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:16px 20px">
+      <summary style="cursor:pointer;font-size:15.5px;font-weight:600;color:#f5f5f7">能播放本地音乐吗？</summary>
+      <p style="margin:12px 0 0;font-size:14.5px;line-height:1.8;color:#b9b9c0">支持。Mineradio 可以导入本地音乐文件，管理本地歌单，并与平台歌单一起播放。</p>
+    </details>
+    <details style="background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:16px 20px">
+      <summary style="cursor:pointer;font-size:15.5px;font-weight:600;color:#f5f5f7">支持哪些系统和平台？</summary>
+      <p style="margin:12px 0 0;font-size:14.5px;line-height:1.8;color:#b9b9c0">支持 Windows 10/11、macOS（Apple 芯片与 Intel）、Android 8.0+、鸿蒙版 v2.2.2、iPhone / iPad（TestFlight 测试版，iOS / iPadOS 17.0+）以及网页版。</p>
     </details>
     <details style="background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:16px 20px">
       <summary style="cursor:pointer;font-size:15.5px;font-weight:600;color:#f5f5f7">下载入口在哪？</summary>
-      <p style="margin:12px 0 0;font-size:14.5px;line-height:1.8;color:#b9b9c0">访问 <a href="https://mineradio.cn/" style="color:#d8ec3f">mineradio.cn</a>，顶部与底部均有下载入口，提供夸克网盘、百度网盘、蓝奏云与 iOS TestFlight 等源。</p>
+      <p style="margin:12px 0 0;font-size:14.5px;line-height:1.8;color:#b9b9c0">访问 <a href="https://mineradio.cn/download.html" style="color:#d8ec3f">mineradio.cn/download.html</a>，按系统选择官方提供的下载源；iPhone / iPad 测试版通过 TestFlight 邀请加入。</p>
     </details>
     <details style="background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:16px 20px">
       <summary style="cursor:pointer;font-size:15.5px;font-weight:600;color:#f5f5f7">有苹果版 / 手机版吗？</summary>
       <p style="margin:12px 0 0;font-size:14.5px;line-height:1.8;color:#b9b9c0">有 macOS 版（v2.2.0）、Android 版（v2.2.0）、鸿蒙版（v2.2.2），以及 iPhone / iPad TestFlight 测试版（需 iOS / iPadOS 17.0+）。测试邀请见 <a href="https://testflight.apple.com/join/75MbmCZP" style="color:#d8ec3f">TestFlight</a>，也可继续用网页版 <a href="https://mineradio.art/" style="color:#d8ec3f">mineradio.art</a>。</p>
     </details>
     <details style="background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:16px 20px">
-      <summary style="cursor:pointer;font-size:15.5px;font-weight:600;color:#f5f5f7">和 LX Music、MusicFree、Folia 有什么区别？</summary>
-      <p style="margin:12px 0 0;font-size:14.5px;line-height:1.8;color:#b9b9c0">LX Music 侧重管理与快捷键，MusicFree 侧重插件与 Android，Folia 侧重歌词动画；Mineradio 侧重视觉氛围（封面粒子、3D 歌单架、流体城市）并提供网页版，定位互补。详见 <a href="/compare.html" style="color:#d8ec3f">对比总览</a>、<a href="/compare-lx-music.html" style="color:#d8ec3f">vs LX Music</a>、<a href="/compare-musicfree.html" style="color:#d8ec3f">vs MusicFree</a>、<a href="/compare-folia.html" style="color:#d8ec3f">vs Folia</a>。</p>
+      <summary style="cursor:pointer;font-size:15.5px;font-weight:600;color:#f5f5f7">有歌词和可视化功能吗？</summary>
+      <p style="margin:12px 0 0;font-size:14.5px;line-height:1.8;color:#b9b9c0">有。Mineradio 提供封面粒子可视化、全屏歌词舞台、逐行歌词高亮、桌面悬浮歌词与自定义视觉控制台。</p>
     </details>
     <details style="background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:16px 20px">
       <summary style="cursor:pointer;font-size:15.5px;font-weight:600;color:#f5f5f7">关于开发者与源码</summary>
@@ -635,7 +543,7 @@ h2 span.inline-block.overflow-hidden{line-height:1.16 !important;padding-bottom:
         <a href="/download.html" style="color:#8e8e96;transition:color .2s" style-hover="color:#f5f5f7">下载</a>
         <a href="/changelog.html" data-i18n="foot_clog" style="color:#8e8e96;transition:color .2s" style-hover="color:#f5f5f7">历史版本</a>
         <a href="/install.html" style="color:#8e8e96;transition:color .2s" style-hover="color:#f5f5f7">安装指南</a>
-        <a href="/compare.html" style="color:#8e8e96;transition:color .2s" style-hover="color:#f5f5f7">对比</a>
+        <a href="/terms.html" style="color:#8e8e96;transition:color .2s" style-hover="color:#f5f5f7">版权与免责</a>
         <a href="#faq" style="color:#8e8e96;transition:color .2s" style-hover="color:#f5f5f7">FAQ</a>
         <a href="https://mineradio.art" target="_blank" rel="noreferrer" data-i18n="foot_web" style="color:#8e8e96;transition:color .2s" style-hover="color:#f5f5f7">网页版</a>
         <a href="#support" data-i18n="foot_fund" style="color:#8e8e96;transition:color .2s" style-hover="color:#f5f5f7">资助我们</a>
@@ -648,14 +556,9 @@ h2 span.inline-block.overflow-hidden{line-height:1.16 !important;padding-bottom:
       <span style="font-size:12.5px;color:#6e6e76"><a href="https://beian.miit.gov.cn/" target="_blank" rel="noreferrer" style="color:#6e6e76;transition:color .2s" style-hover="color:#f5f5f7">豫ICP备2026063170号</a></span>
       <span style="font-size:11px;color:rgba(255,255,255,.18);letter-spacing:.03em" data-i18n="foot_proof">爱发电证明原作者是XxHuber</span>
     </div>
-    <nav class="foot-friends" data-mr-friends aria-label="友情链接" style="display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 18px;margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.06);font-size:13px;line-height:1.6">
-      <span class="foot-friends-label" style="flex:none;color:#6e6e76;font-size:12px;font-weight:600;letter-spacing:.08em">友情链接</span>
-      <a href="https://wave.kugou.com/" target="_blank" rel="noopener noreferrer" style="color:#8e8e96;text-decoration:none">酷狗 WAVE</a>
-      <span class="foot-friends-apply" style="color:#6e6e76;font-size:12px">申请友链：<a href="mailto:support@mineradio.cn?subject=%E7%94%B3%E8%AF%B7%E5%8F%8B%E6%83%85%E9%93%BE%E6%8E%A5" style="color:#6e6e76;border-bottom:1px solid rgba(255,255,255,.14);text-decoration:none">support@mineradio.cn</a></span>
-    </nav>
+    <p style="margin:22px 0 0;padding-top:18px;border-top:1px solid rgba(255,255,255,.06);font-size:12px;line-height:1.8;color:#6e6e76">本站仅提供软件介绍与下载，不存储、不传播音乐内容；音乐版权归各平台及权利人所有。第三方音乐平台的曲目播放与音质权限，以对应平台及个人账号的授权情况为准。如有侵权，请联系 support@mineradio.cn。</p>
   </div>
 </footer>
-<script src="/js/friend-links.js?v=1" defer></script>
 
 <sc-if value="{{ dlOpen }}" hint-placeholder-val="{{ false }}">
   <div onClick="{{ dlMaskClick }}" data-dl-mask style="position:fixed;inset:0;z-index:95;background:rgba(0,0,0,.6);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);display:flex;align-items:center;justify-content:center;padding:24px">
@@ -719,21 +622,22 @@ h2 span.inline-block.overflow-hidden{line-height:1.16 !important;padding-bottom:
   <div style="max-width:720px;margin:0 auto;line-height:1.8;font-size:15px">
     <p style="margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.14em;color:#d8ec3f">OFFICIAL SITE</p>
     <h2 style="margin:0 0 16px;font-size:26px;font-weight:700;letter-spacing:-.02em;color:#f5f5f7">Mineradio 站点说明</h2>
-    <p style="margin:0 0 14px">本站 <strong style="color:#f5f5f7">mineradio.cn</strong> 是 Mineradio 的官方网站与唯一官方下载入口。Mineradio 是一款免费开源（GPL-3.0）音乐播放器，支持 Windows、macOS、Android、鸿蒙、iPhone / iPad（TestFlight）以及网页版，聚合搜索网易云音乐、QQ 音乐、酷狗、Spotify 等音源，并提供封面粒子可视化、3D 歌单架、桌面歌词与流体城市等视觉能力。</p>
-    <p style="margin:0 0 14px">请认准域名 <strong style="color:#f5f5f7">mineradio.cn</strong>。互联网上若出现 mineradioplay、mineradiobfq 等仿冒或镜像站点，请勿下载其安装包。官方安装包、TestFlight 邀请与更新说明均以本站公布链接为准。</p>
+    <p style="margin:0 0 14px">本站 <strong style="color:#f5f5f7">mineradio.cn</strong> 是 Mineradio 的官方网站与唯一官方下载入口。Mineradio 是一款开源（GPL-3.0）的可视化音乐播放器，支持 Windows、macOS、Android、鸿蒙、iPhone / iPad（TestFlight）以及网页版，提供粒子光影、全屏歌词舞台、桌面歌词、歌单同步与本地音乐导入。</p>
+    <p style="margin:0 0 14px">请认准域名 <strong style="color:#f5f5f7">mineradio.cn</strong>。互联网上若出现非官方镜像或仿冒站点，请勿下载其安装包。官方安装包、TestFlight 邀请与更新说明均以本站公布链接为准。</p>
     <h3 style="margin:28px 0 12px;font-size:18px;font-weight:700;color:#f5f5f7">官方入口</h3>
     <ul style="margin:0;padding-left:1.2em">
       <li style="margin:0 0 8px"><a href="/download.html" style="color:#d8ec3f">下载 Mineradio 官方安装包</a>（Windows / macOS / Android / 鸿蒙 / iOS / 网页版）</li>
       <li style="margin:0 0 8px"><a href="/install.html" style="color:#d8ec3f">安装指南</a>：SmartScreen、「已损坏」、未知来源与 TestFlight 排错</li>
-      <li style="margin:0 0 8px"><a href="/features.html" style="color:#d8ec3f">功能介绍</a> · <a href="/changelog.html" style="color:#d8ec3f">历史版本</a> · <a href="/compare.html" style="color:#d8ec3f">和其他播放器对比</a></li>
+      <li style="margin:0 0 8px"><a href="/features.html" style="color:#d8ec3f">功能介绍</a> · <a href="/changelog.html" style="color:#d8ec3f">历史版本</a> · <a href="/terms.html" style="color:#d8ec3f">版权与免责声明</a></li>
       <li style="margin:0 0 8px"><a href="https://mineradio.art/" style="color:#d8ec3f">网页版 mineradio.art</a> · <a href="https://github.com/XxHuberrr/Mineradio" style="color:#d8ec3f">GitHub 源码</a></li>
       <li style="margin:0 0 8px">联系邮箱：<a href="mailto:support@mineradio.cn" style="color:#d8ec3f">support@mineradio.cn</a></li>
     </ul>
     <h3 style="margin:28px 0 12px;font-size:18px;font-weight:700;color:#f5f5f7">常见问题</h3>
-    <p style="margin:0 0 10px"><strong style="color:#f5f5f7">Mineradio 是免费的吗？</strong> 是。完全免费开源，无广告、无内购；第三方音源的会员权益以对应平台规则为准。</p>
-    <p style="margin:0 0 10px"><strong style="color:#f5f5f7">下载入口在哪？</strong> 打开 <a href="https://mineradio.cn/download.html" style="color:#d8ec3f">https://mineradio.cn/download.html</a>，按系统选择夸克网盘、百度网盘、蓝奏云或 TestFlight。</p>
+    <p style="margin:0 0 10px"><strong style="color:#f5f5f7">Mineradio 是免费的吗？</strong> 软件功能完全免费、开源、无广告；第三方音乐平台的曲目播放与音质权限，以对应平台及个人账号的授权情况为准。</p>
+    <p style="margin:0 0 10px"><strong style="color:#f5f5f7">能同步歌单或播放本地音乐吗？</strong> 可以登录自己的平台账号同步歌单与收藏，也可以导入本地音乐，与平台歌单一起播放。</p>
+    <p style="margin:0 0 10px"><strong style="color:#f5f5f7">下载入口在哪？</strong> 打开 <a href="https://mineradio.cn/download.html" style="color:#d8ec3f">https://mineradio.cn/download.html</a>，按系统选择官方提供的下载源。</p>
     <p style="margin:0 0 10px"><strong style="color:#f5f5f7">有鸿蒙版吗？</strong> 有。鸿蒙版当前为 v2.2.2，可在下载页「鸿蒙」入口获取。</p>
-    <p style="margin:0"><strong style="color:#f5f5f7">和 LX Music、MusicFree 有何不同？</strong> Mineradio 侧重视觉氛围与多端体验；详见 <a href="/compare.html" style="color:#d8ec3f">对比总览</a>。</p>
+    <p style="margin:10px 0 0;font-size:12.5px;line-height:1.8;color:#8e8e96">本站仅提供软件介绍与下载，不存储、不传播音乐内容；音乐版权归各平台及权利人所有。如有侵权，请联系 support@mineradio.cn，我们会在核实后处理。</p>
   </div>
 </section>
 
@@ -781,7 +685,7 @@ class Component extends DCLogic {
     hero_cta: { zh: '选择版本', en: 'Choose version' }, hero_demo: { zh: '查看源码', en: 'View source' },
     hero_free: { zh: '免费 · 开源 · 多端可用', en: 'Free · open source · multi-platform' }, hero_scroll: { zh: '往下滑', en: 'SCROLL' },
     stat1: { zh: 'GitHub Star · 上线首月', en: 'GitHub stars · first month' }, stat2: { zh: '完全开源', en: 'Fully open source' }, stat3t: { zh: '多端可用', en: 'Multi-platform' }, stat4: { zh: '无广告 · 无内购', en: 'No ads · no IAP' },
-    search_p: { zh: '网易云音乐、QQ 音乐、酷狗、汽水、Spotify——登录自己的账号，搜索、歌单与收藏在同一处汇合。', en: 'NetEase, QQ Music, Kugou, Soda and Spotify — sign in with your own accounts; search, playlists and favorites meet in one place.' },
+    search_p: { zh: '登录自己的音乐平台账号，同步歌单与收藏；也可以导入本地音乐，在一个播放器里继续听。', en: 'Sign in with your own music accounts to sync playlists and favorites, or import local music and keep listening in one player.' },
     search_note: { zh: '想听就搜，画面随声音一起生长。', en: 'Search and play — the visuals grow with the sound.' },
     src1: { zh: '网易云', en: 'NetEase' }, src2: { zh: 'QQ 音乐', en: 'QQ Music' }, src3: { zh: '酷狗', en: 'Kugou' }, src4: { zh: '汽水', en: 'Soda' }, src5: { zh: '播客', en: 'Podcasts' },
     vis_lead: { zh: '粒子、镜头、色彩全部可调。', en: 'Particles, camera and color — all yours to tune.' },
@@ -803,7 +707,7 @@ class Component extends DCLogic {
     ges_chip: { zh: '摄像头识别 · 全程本地', en: 'Camera gestures · fully local' },
     b1_h: { zh: '控制条，一眼全局。', en: 'One bar, full control.' }, b1_p: { zh: '播放、进度、频谱在同一条上实时走动，暂停与继续一键即达。', en: 'Playback, progress and spectrum move live on one bar; pause and resume are one click away.' },
     b2_h: { zh: '打开，就有安排。', en: 'Open it, it\u2019s ready.' }, b2_p: { zh: '首页六张卡，从歌单到画像一步直达。', en: 'Six home cards take you from playlists to your listening profile in one tap.' },
-    dl_sub: { zh: '桌面、手机、平板、浏览器，全部免费。', en: 'Desktop, phone, tablet and browser. All free.' },
+    dl_sub: { zh: '软件功能免费，桌面、手机、平板与浏览器多端可用。', en: 'Free app features across desktop, mobile, tablet and browser.' },
     get1: { zh: '获取 ↓', en: 'Get ↓' }, get2: { zh: '获取 ↓', en: 'Get ↓' }, get3: { zh: '获取 ↓', en: 'Get ↓' },
     web_t: { zh: '网页版', en: 'Web app' }, web_s: { zh: 'mineradio.art · 浏览器打开', en: 'mineradio.art · in browser' }, web_go: { zh: '打开 ↗', en: 'Open ↗' },
     dl_note: { zh: '鸿蒙版 v2.2.2 已开放；iPhone / iPad 测试版走 TestFlight；网页版可在浏览器直接打开。', en: 'HarmonyOS v2.2.2 is available; iPhone / iPad beta is on TestFlight; the web app opens in your browser.' },
@@ -835,11 +739,11 @@ class Component extends DCLogic {
   };
   T = {
     heroA: { zh: '听见，', en: 'Hear it.' }, heroB: { zh: '也看见。', en: 'See it too.' },
-    searchEye: { zh: '聚合搜索', en: 'UNIFIED SEARCH' }, searchH: { zh: '想听什么，一个搜索框', en: 'Whatever you want, one search box' },
+    searchEye: { zh: '搜索与歌单', en: 'SEARCH & PLAYLISTS' }, searchH: { zh: '想听什么，一个搜索框', en: 'Whatever you want, one search box' },
     searchPh: { zh: '请输入文本', en: 'Enter text' },
     visEye: { zh: '视觉控制台', en: 'VISUAL CONSOLE' }, visH: { zh: '随节拍生长的视觉', en: 'Visuals that grow with the beat' },
     coverEye: { zh: '封面粒子', en: 'COVER PARTICLES' }, coverH: { zh: '每张封面，都是开场', en: 'Every cover is an opening act' },
-    lyrEye: { zh: '歌词舞台', en: 'LYRICS STAGE' }, lyrH: { zh: '歌词，跨源对齐', en: 'Lyrics, aligned across sources' },
+    lyrEye: { zh: '歌词舞台', en: 'LYRICS STAGE' }, lyrH: { zh: '歌词，逐行对齐', en: 'Lyrics, aligned line by line' },
     gesEye: { zh: '手势控制', en: 'GESTURE CONTROL' }, gesH: { zh: '抬手，就能控制', en: 'Raise a hand to take control' },
     praiseEye: { zh: '来自社区', en: 'FROM THE COMMUNITY' }, praiseH: { zh: '应用反馈', en: 'User feedback' },
     dlEye: { zh: '免费下载', en: 'FREE DOWNLOAD' }, dlH: { zh: '下载 Mineradio。', en: 'Download Mineradio.' },

@@ -1,72 +1,44 @@
 # Mineradio
 
-> Mineradio 是一款免费开源的多平台音乐播放器，支持 Windows、macOS、Android、iPhone / iPad（TestFlight）和网页版。聚合搜索网易云音乐、QQ音乐、酷狗音乐、Spotify 等多个平台，提供封面粒子可视化、桌面歌词与手势控制。
+> Mineradio 是一款开源的可视化音乐播放器，支持 Windows、macOS、Android、鸿蒙、iPhone / iPad（TestFlight）与网页版。支持登录个人音乐平台账号同步歌单与收藏，也支持本地音乐导入，提供封面粒子可视化、全屏歌词舞台与桌面歌词。软件功能免费；第三方音乐平台的曲目播放与音质权限，以对应平台及个人账号的授权情况为准。
 
-Mineradio 由独立开发者 XxHuber 创建，完全免费、无广告、无内购，代码开源。当前最新版本为 Windows / Android / macOS 均为 v2.2.0；iOS / iPadOS 已开放 TestFlight 测试（需 17.0+）。mineradio.cn 提供多下载源（夸克网盘、百度网盘、蓝奏云、TestFlight）。
+Mineradio 由独立开发者 XxHuber 创建，代码以 GPL-3.0 开源，无广告、无内购。当前版本：Windows / macOS / Android v2.2.0，鸿蒙版 v2.2.2；iOS / iPadOS 通过 TestFlight 测试（需 17.0+）。mineradio.cn 提供官方下载入口与安装说明。
 
 ## 核心功能
 
-- 聚合搜索：支持网易云音乐、QQ音乐、酷狗音乐、Spotify 等多平台音乐源搜索
+- 账号与本地：登录个人音乐平台账号同步歌单与收藏；支持导入本地音乐并管理本地歌单
 - 封面粒子可视化：专辑封面化为粒子特效，随音乐律动
-- 桌面歌词：悬浮桌面歌词显示，支持手势控制
-- 多平台支持：Windows 10/11、macOS（Apple Silicon / Intel）、Android 8.0+、iPhone / iPad（TestFlight，iOS / iPadOS 17.0+）、Web 网页版
-- 免费开源：完全免费，无广告，无内购
+- 歌词舞台：全屏歌词、逐行高亮与桌面悬浮歌词
+- 多平台支持：Windows 10/11、macOS（Apple Silicon / Intel）、Android 8.0+、鸿蒙、iPhone / iPad（TestFlight）、Web 网页版
+- 开源免费：软件功能完全免费，无广告、无内购
 
 ## 下载
 
-- [官方下载页](https://mineradio.cn/download.html): Windows / macOS / Android / iOS / 网页版多源下载
-- [安装指南](https://mineradio.cn/install.html): SmartScreen、macOS 已损坏、Android APK、iOS TestFlight 排错
-- [Windows 版](https://mineradio.cn/download.html): v2.2.0，支持 Windows 10/11，安装包 .exe 格式
-- [macOS 版](https://mineradio.cn/download.html): v2.2.0，Apple Silicon / Intel
-- [Android 版](https://mineradio.cn/download.html): v2.2.0，支持 Android 8.0+，APK 格式。本次更新：每日推荐分平台、在线歌词、Folia 动画、应用内更新、插件市场
-- [iPhone / iPad 测试版](https://testflight.apple.com/join/75MbmCZP): TestFlight，需 iOS / iPadOS 17.0+
-- [网页版](https://mineradio.art/): 无需下载，浏览器直接使用
-
-## 功能与版本
-
-- [功能介绍](https://mineradio.cn/features.html): 粒子可视化、聚合搜索、3D 歌单架、桌面歌词、四端与网页版
-- [历史版本](https://mineradio.cn/changelog.html): Android / Windows / macOS 版本记录与更新说明
-
-## 对比
-
-- [对比总览](https://mineradio.cn/compare.html)
-- [vs LX Music](https://mineradio.cn/compare-lx-music.html)
-- [vs MusicFree](https://mineradio.cn/compare-musicfree.html)
-- [vs Folia](https://mineradio.cn/compare-folia.html)
-
-## 状态
-
-项目持续更新与维护中；请从下载页获取最新安装包。
-
-## 下载源
-
-- 夸克网盘
-- 百度网盘（提取码 SJHP）
-- 蓝奏云
+- [官方下载页](https://mineradio.cn/download.html)：Windows / macOS / Android / 鸿蒙 / iOS / 网页版
+- [安装指南](https://mineradio.cn/install.html)：SmartScreen、macOS「已损坏」、Android APK、iOS TestFlight 排错
+- [功能介绍](https://mineradio.cn/features.html)：粒子可视化、歌词舞台、3D 歌单架、桌面歌词
+- [历史版本](https://mineradio.cn/changelog.html)：版本更新记录
 
 ## 常见问题
 
-- Mineradio 是免费的吗？是的，完全免费且开源，无广告无内购。可以免费听歌。
-- Mineradio 支持哪些平台？Windows 10/11、macOS（Apple芯片和Intel）、Android 8.0+、网页版。
-- Mineradio 支持哪些音乐源？网易云音乐、QQ音乐、酷狗音乐、Spotify 等。
-- Mineradio 网站入口在哪？网站地址 https://mineradio.cn，浏览器输入 mineradio.cn 直接访问。
-- Mineradio 下载入口在哪？访问本站后页面顶部和底部有下载入口按钮，支持夸克网盘/百度网盘/蓝奏云多下载源。
-- Mineradio 有苹果版吗？支持 macOS（Apple芯片和Intel），暂无 iOS/iPhone 版，可用网页版。
-- Mineradio 有手机版吗？有，Android 8.0+，版本 v2.2.0，本站下载 APK。也可用网页版。
-- Mineradio 是开源音乐下载器吗？是开源音乐播放器，代码开源，支持在线播放和本地音乐播放。
-- Mineradio 有可视化音乐功能吗？有，封面粒子可视化是核心特色，专辑封面化为粒子特效随音乐律动。
-- Mineradio 可以免费听歌吗？可以，完全免费无广告，聚合搜索多平台音乐。
-- Mac 用户怎么选版本？本站自动检测芯片架构，Apple 芯片推荐 arm64，Intel 推荐x64，检测失败默认提供 Intel 版本。
+- Mineradio 是免费的吗？软件功能完全免费且开源，无广告无内购；第三方音乐平台的曲目与音质以对应平台及个人账号授权为准。
+- Mineradio 支持哪些平台？Windows 10/11、macOS（Apple 芯片与 Intel）、Android 8.0+、鸿蒙、iPhone / iPad（TestFlight，iOS / iPadOS 17.0+）、Web 网页版。
+- 怎么同步歌单？在软件内选择对应音乐平台，使用自己的账号登录后同步个人歌单与收藏。
+- 能播放本地音乐吗？可以，支持本地音乐导入与本地歌单管理。
+- 网站入口在哪？https://mineradio.cn
+- 下载入口在哪？https://mineradio.cn/download.html
+- 有苹果版吗？有 macOS 版与 iPhone / iPad TestFlight 测试版；也可使用网页版 https://mineradio.art/
+- 有可视化与歌词功能吗？有，封面粒子可视化、全屏歌词舞台、逐行高亮与桌面歌词。
+
+## 版权说明
+
+本站仅提供软件介绍与下载，不存储、不制作、不传播音乐内容，也不提供音乐下载。音乐版权归各音乐平台及权利人所有；用户应通过合法渠道获取内容，并在对应平台及个人账号的授权范围内播放。如有侵权，请联系 support@mineradio.cn，我们会在核实后处理。
 
 ## 关键信息
 
 - 网站：https://mineradio.cn
+- 网页版：https://mineradio.art/
+- 源码：https://github.com/XxHuberrr/Mineradio
 - 联系邮箱：support@mineradio.cn
 - 开发者：XxHuber
-- 最新版本：Windows / Android / macOS 均为 v2.2.0
-- 许可证：免费开源
-- 最后更新：2026-11-07
-
-## Optional
-
-- [llms-full.txt](https://mineradio.cn/llms-full.txt): 完整内容版，包含全部详细信息的 Markdown 文件
+- 最后更新：2026-12-25

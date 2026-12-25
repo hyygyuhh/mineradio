@@ -1,8 +1,6 @@
 /*! Mineradio friend links — edit LINKS to update footer 友情链接 */
 (function () {
-  var LINKS = [
-    { name: '酷狗 WAVE', url: 'https://wave.kugou.com/' }
-  ];
+  var LINKS = [];
 
   function ensureStyles() {
     if (document.getElementById('mr-friend-links-css')) return;

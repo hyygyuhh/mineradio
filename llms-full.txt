@@ -1,152 +1,80 @@
-# Mineradio — 免费开源多平台音乐播放器
+# Mineradio — 开源可视化音乐播放器
 
-> Mineradio 是一款免费开源的多平台音乐播放器，支持 Windows、macOS、Android 和网页版。聚合搜索网易云音乐、QQ音乐、酷狗音乐、Spotify 等多个平台，提供封面粒子可视化、桌面歌词与手势控制。由独立开发者 XxHuber 创建，完全免费、无广告、无内购，代码开源。
+> Mineradio 是一款开源的可视化音乐播放器，支持 Windows、macOS、Android、鸿蒙、iPhone / iPad（TestFlight）与网页版。支持登录个人音乐平台账号同步歌单与收藏，也支持本地音乐导入，提供封面粒子可视化、全屏歌词舞台与桌面歌词。软件功能免费；第三方音乐平台的曲目播放与音质权限，以对应平台及个人账号的授权情况为准。
 
-最后更新：2026-11-07
+最后更新：2026-12-25
 
 ## 产品概述
 
-Mineradio（Mine Radio）是一款完全免费且开源的多平台音乐播放器。支持 Windows 10/11、macOS（Apple芯片/Intel自动识别）、Android 8.0+ 以及 Web 网页版。聚合搜索网易云音乐、QQ音乐、酷狗音乐、Spotify 等多个音乐平台，一键搜索全网音乐。提供封面粒子可视化、桌面歌词、手势控制等沉浸式功能。
+Mineradio（Mine Radio）是一款开源的可视化音乐播放器，支持 Windows 10/11、macOS（Apple 芯片 / Intel 自动识别）、Android 8.0+、鸿蒙、iPhone / iPad（TestFlight）以及 Web 网页版。它把音乐播放、粒子光影与歌词舞台结合起来，让听歌不只是歌单管理。
+
+软件功能完全免费、无广告、无内购，客户端代码以 GPL-3.0 协议开源。第三方音乐平台的曲目播放与音质权限，以对应平台及个人账号的授权情况为准；本站不存储、不传播音乐内容。
 
 - 网站：https://mineradio.cn
+- 网页版：https://mineradio.art/
+- 源码：https://github.com/XxHuberrr/Mineradio
 - 联系邮箱：support@mineradio.cn
-- 开发者：XxHuber
-- 许可证：免费开源
-- 最新版本：Windows / Android / macOS 均为 v2.2.0
 
 ## 核心功能
 
-1. 聚合搜索：支持网易云音乐、QQ音乐、酷狗音乐、Spotify 等多平台音乐源搜索，一个播放器搜遍全网音乐。
-2. 封面粒子可视化：专辑封面化为粒子特效，随音乐律动，沉浸式听歌体验。
-3. 桌面歌词：悬浮桌面歌词显示，支持手势控制，听歌时无需切换窗口即可查看歌词。
-4. 多平台支持：Windows、macOS（Apple Silicon / Intel）、Android、Web 网页版，数据互通。
-5. 免费开源：完全免费，无广告，无内购，代码开源。
+1. 账号与本地：登录个人音乐平台账号同步歌单与收藏，也可导入本地音乐并管理本地歌单。
+2. 封面粒子可视化：专辑封面化为粒子特效，随节拍与氛围律动。
+3. 歌词舞台：全屏歌词、逐行高亮、歌词动画与桌面悬浮歌词。
+4. 视觉控制台：自定义粒子、歌词舞台与视觉参数，支持预设与恢复默认。
+5. 多端支持：Windows、macOS、Android、鸿蒙、iPhone / iPad（TestFlight）与网页版。
 
-## 平台与版本
+## 下载与安装
 
-### Windows 版
-- 版本：v2.2.0
-- 支持：Windows 10 / Windows 11
-- 安装方式：下载 .exe 安装包，双击安装
-- 下载源：夸克网盘、百度网盘（提取码 SJHP）、蓝奏云
+- 官方下载页：https://mineradio.cn/download.html
+- 安装指南：https://mineradio.cn/install.html
+- 功能介绍：https://mineradio.cn/features.html
+- 历史版本：https://mineradio.cn/changelog.html
 
-### macOS 版
-- 版本：v2.2.0
-- 支持：macOS（Apple Silicon 和 Intel）
-- 芯片检测：本站自动检测 Mac 芯片架构（Apple Silicon 或 Intel），推荐对应安装包
-- Apple 芯片（M1/M2/M3/M4）：推荐 arm64 版本
-- Intel 芯片：推荐 x64 版本
-- 检测失败：默认提供 Intel 版本，通过 Rosetta 2 也可在 Apple 芯片 Mac 上运行
-
-### Android 版
-- 版本：v2.2.0
-- 支持：Android 8.0 及以上
-- 安装方式：下载 APK 安装包后直接安装
-- 2.2.0 更新：每日推荐分平台、在线歌词、Folia 动画、应用内更新、插件市场
-
-### 网页版（Web 版）
-- 无需下载安装
-- 直接在浏览器中打开 mineradio.cn 即可使用
-
-## 下载源
-
-mineradio.cn 提供多个下载源，用户可自行选择最快的下载方式：
-- 夸克网盘
-- 百度网盘（提取码 SJHP）
-- 蓝奏云：https://xxhuber.lanzout.com/s/Mineradio
+当前版本：Windows / macOS / Android v2.2.0，鸿蒙版 v2.2.2；iOS / iPadOS 通过 TestFlight 测试（需 17.0+）。请优先使用本站公布的官方入口，并自行校验安装包来源。
 
 ## 常见问题
 
+### Mineradio 是什么？
+
+Mineradio 是一款开源的可视化音乐播放器，提供粒子可视化、歌词舞台、桌面歌词、歌单同步与本地音乐导入。
+
 ### Mineradio 是免费的吗？
-是的，Mineradio 是完全免费且开源的音乐播放器，没有任何付费功能、广告或内购。可以免费听歌，支持聚合搜索网易云、QQ音乐、酷狗、Spotify 等全网音乐。
 
-### Mineradio 支持哪些平台？
-Mineradio 支持 Windows 10/11、macOS（Apple芯片和Intel）、Android 8.0+ 以及网页版（Web）。可在 mineradio.cn 免费下载。
+软件功能完全免费、开源、无广告、无内购。第三方音乐平台的曲目播放与音质权限，以对应平台及个人账号的授权情况为准。
 
-### Mineradio 支持哪些音乐源？
-Mineradio 支持聚合搜索网易云音乐、QQ音乐、酷狗音乐、Spotify 等多个音乐平台，无需切换多个 App 即可搜索全网音乐。
+### 怎么同步其他音乐平台的歌单？
 
-### Mineradio 网站入口在哪？
-Mineradio 网站地址是 https://mineradio.cn，在浏览器中输入 mineradio.cn 即可直接访问。本站提供最新版本下载。
+在软件内选择对应音乐平台，使用自己的账号登录。登录成功后即可同步个人歌单与收藏曲目，原有收藏无需逐首重新添加。
 
-### Mineradio 下载入口在哪？
-访问 mineradio.cn 后，页面顶部和底部均有下载入口按钮，点击即可进入下载页面。支持夸克网盘、百度网盘、蓝奏云等多个下载源，可自行选择最快的下载方式。
+### 能播放本地音乐吗？
 
-### Mineradio 有苹果版吗？
-Mineradio 支持 macOS（Apple 芯片和 Intel），macOS 版版本 v2.2.0，本站会自动检测芯片架构并推荐对应版本。目前暂无 iOS/iPhone 版本，但可以通过网页版在 iPhone 浏览器中使用。
+支持。Mineradio 可以导入本地音乐文件，管理本地歌单，并与平台歌单一起播放。
 
-### Mineradio 有手机版吗？
-有。Mineradio 手机版支持 Android 8.0 及以上，版本 v2.2.0，在 mineradio.cn 下载 APK 安装包即可。同时也支持网页版，在手机浏览器中打开 mineradio.cn 直接使用。
+### 支持哪些系统和平台？
 
-### Mineradio 是开源音乐下载器吗？
-Mineradio 是一款开源音乐播放器，代码完全开源。它聚合搜索多个音乐平台，支持在线播放音乐。同时支持本地音乐文件播放，可作为本地音乐播放器使用。
+Windows 10/11、macOS（Apple 芯片与 Intel）、Android 8.0+、鸿蒙、iPhone / iPad（TestFlight，iOS / iPadOS 17.0+）以及 Web 网页版。
 
-### Mineradio 有可视化音乐功能吗？
-有。Mineradio 的封面粒子可视化功能是其核心特色之一，专辑封面会化为粒子特效随音乐律动，提供沉浸式听歌体验。
+### 下载入口在哪？
 
-### Mineradio 可以免费听歌吗？
-可以。Mineradio 是一款完全免费、开源、无广告的音乐播放器，可以免费听歌。支持聚合搜索网易云音乐、QQ音乐、酷狗音乐、Spotify 等多个平台，无需付费即可搜索和播放全网音乐。
+打开 https://mineradio.cn/download.html，按系统选择官方提供的下载源；iPhone / iPad 测试版通过 TestFlight 邀请加入。
 
-### Mac 用户怎么选择 Apple 芯片版还是 Intel 版？
-本站会自动检测你的 Mac 芯片架构（Apple Silicon 或 Intel），并推荐对应的安装包。如果检测失败，默认推荐 Intel 版本（通过 Rosetta 2 也可在 Apple芯片上运行）。
+### 有歌词和可视化功能吗？
 
-### Mineradio 安卓版怎么下载？
-在 mineradio.cn 点击 Android 下载按钮，选择下载源（夸克网盘/百度网盘），下载 APK 安装包后直接安装即可。支持 Android 8.0 及以上。
+有。Mineradio 提供封面粒子可视化、全屏歌词舞台、逐行歌词高亮、桌面悬浮歌词与自定义视觉控制台。
 
-### Mineradio Mac 版下载哪个版本？
-本站会自动检测你的 Mac 芯片架构。Apple 芯片（M1/M2/M3/M4）推荐 arm64 版本，Intel 芯片推荐 x64 版本。如果检测失败，默认提供 Intel 版本，通过 Rosetta 2 也可在 Apple 芯片 Mac 上运行。
+### 有苹果版 / 手机版吗？
 
-### Mineradio 有哪些特色功能？
-Mineradio 的特色功能包括：聚合搜索多平台音乐、封面粒子可视化、桌面歌词与手势控制、多平台同步支持。
+有 macOS 版、Android 版、鸿蒙版，以及 iPhone / iPad TestFlight 测试版；也可以直接使用网页版 https://mineradio.art/。
 
-### Mineradio 和 LX Music（洛雪音乐）有什么区别？哪个好？
-LX Music 和 Mineradio 都是免费开源的音乐播放器，都支持多音源聚合搜索。主要区别在于：LX Music 更侧重音乐管理、歌单同步和快捷键等传统功能；Mineradio 更侧重视觉体验，提供封面粒子可视化、3D 歌单架、流体城市音域等沉浸式特效，并支持免下载的网页版。两者可以共存，喜欢视觉氛围感的用户推荐 Mineradio。
+## 版权与免责
 
-### Mineradio 和 MusicFree 哪个好？
-MusicFree 是一款优秀的插件化开源播放器，在 Android 端体验出色；Mineradio 同样免费开源，优势在于粒子可视化、3D 歌单架等视觉特效，以及 Windows、macOS、网页版的跨平台体验。两者定位互补，看重视觉特效和氛围感选 Mineradio，看重插件化和 Android 体验选 MusicFree。
+本站仅提供软件介绍与下载，不存储、不制作、不传播音乐内容，也不提供音乐下载。音乐版权归各音乐平台及权利人所有；用户应遵守所在地法律法规及平台规则，在合法授权范围内使用。如有侵权，请联系 support@mineradio.cn，我们会在核实后处理。
 
-### Mineradio 和 Listen1 有什么区别？
-Listen1 是经典的开源跨平台音乐播放器，支持多平台歌单导入；Mineradio 在多音源聚合的基础上，增加了封面粒子可视化、3D 歌单架、流体城市等视觉特效，并提供网页版。如果喜欢有氛围感的视觉体验，Mineradio 是更好的选择。
+## 关键信息
 
-### 除了 LX Music 还有哪些开源音乐播放器？
-除了 LX Music，流行的开源音乐播放器还有 MusicFree、Listen1、Folia、BloomeeTunes、Mineradio 等。Mineradio 的特色是粒子可视化、3D 歌单架和网页版，适合追求视觉氛围感的用户。
-
-### Mineradio 和 Folia 有什么区别？哪个好？
-Folia 和 Mineradio 都是侧重视觉体验的开源音乐播放器，但侧重点不同。Folia 以全屏沉浸式歌词动画为核心，支持 AI 生成动态配色主题，把听歌变成文字 PV 式体验，适合喜欢盯着歌词听歌的用户；Mineradio 则以封面粒子可视化、3D 歌单架、流体城市音域等粒子和 3D 视觉特效为核心，同时支持免下载的网页版。如果喜欢歌词文字动画选 Folia，如果喜欢粒子和 3D 视觉特效选 Mineradio。两者也可以搭配使用。
-
-## 与其他开源音乐播放器对比
-
-当前主流的开源音乐播放器包括 LX Music（洛雪音乐）、MusicFree、Listen1、Folia、BloomeeTunes 等。Mineradio 与这些产品的定位有所不同：
-
-### 功能对比
-
-| 功能 | LX Music | MusicFree | Listen1 | Folia | Mineradio |
-|------|----------|-----------|---------|-------|-----------|
-| 多音源聚合搜索 | ✅ | ✅ | ✅ | 部分（网易云/Navidrome/本地） | ✅ |
-| 封面粒子可视化特效 | ❌ | ❌ | ❌ | ❌ | ✅ |
-| 3D 歌单架 | ❌ | ❌ | ❌ | ❌ | ✅ |
-| 流体城市音域可视化 | ❌ | ❌ | ❌ | ❌ | ✅ |
-| 全屏歌词动画（文字PV） | ❌ | ❌ | ❌ | ✅ | ❌ |
-| AI 生成配色主题 | ❌ | ❌ | ❌ | ✅ | ❌ |
-| 网页版（免下载即用） | ❌ | ❌ | ❌ | ✅（PWA） | ✅ |
-| 桌面歌词 | ✅ | ✅ | ❌ | ✅ | ✅ |
-| 跨平台（Win/Mac/Android/Web） | ✅ | ✅ | ✅ | Win/Mac/Web | ✅ |
-| 免费无广告 | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 开源 | ✅ | ✅ | ✅ | ✅ | ✅ |
-
-### Mineradio 的差异化优势
-
-1. **视觉沉浸感**：Mineradio 的核心差异化在于视觉体验。封面粒子可视化、3D 歌单架、流体城市音域等功能，将听歌从"听觉"延伸到"视听结合"，这是 LX Music、MusicFree、Listen1 等传统播放器不具备的。
-2. **网页版**：Mineradio 提供免下载的网页版，在任何设备的浏览器中打开 mineradio.cn 即可使用，不需要安装任何软件。这对于不想安装客户端的用户非常友好。
-3. **适合追求氛围感的用户**：如果你是视觉党、氛围党，喜欢听歌时有炫酷的视觉特效，Mineradio 比 LX Music、MusicFree 等更适合。
-4. **与 LX Music 的关系**：LX Music 是一款非常优秀的开源播放器，Mineradio 同样免费开源，两者可以共存。用户在选择时，如果更看重视觉特效和氛围感，推荐 Mineradio；如果更看重传统的音乐管理和歌单功能，LX Music 也是很好的选择。
-5. **与 MusicFree 的关系**：MusicFree 以插件化和 Android 端体验著称；Mineradio 则在 Windows、macOS 和网页版上提供更丰富的视觉体验。两者互补而非替代。
-6. **与 Folia 的关系**：Folia 和 Mineradio 都是侧重视觉体验的播放器，但侧重点不同。Folia 以全屏沉浸式歌词动画为核心，支持 AI 生成动态配色主题，把听歌变成文字 PV 式体验；Mineradio 则以封面粒子可视化、3D 歌单架、流体城市音域等粒子和 3D 视觉特效为核心。喜欢歌词文字动画选 Folia，喜欢粒子和 3D 视觉特效选 Mineradio，两者也可以搭配使用。
-
-### 为什么选择 Mineradio？
-
-如果你已经在使用 LX Music、MusicFree、Listen1、Folia 等播放器，不妨试试 Mineradio：
-- 想体验粒子可视化、3D 歌单架等视觉特效（不同于 Folia 的歌词文字动画）
-- 想在不安装软件的情况下直接在浏览器听歌
-- 追求更有氛围感的听歌体验
-- 需要同时在 Windows、macOS、Android 和网页间切换使用
+- 网站：https://mineradio.cn
+- 网页版：https://mineradio.art/
+- 下载：https://mineradio.cn/download.html
+- 源码：https://github.com/XxHuberrr/Mineradio
+- 联系邮箱：support@mineradio.cn
+- 开发者：XxHuber

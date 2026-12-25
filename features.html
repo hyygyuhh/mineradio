@@ -22,6 +22,9 @@
 <link rel="stylesheet" href="/page.css">
 <script>window.MR_ANALYTICS={baidu:'78f7b7ba65689eaeae9e9a7e4b796704',clarity:'y5df0zq3wk',ga4:''};</script>
 <script src="/js/analytics.js?v=6" defer></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://mineradio.cn/"},{"@type":"ListItem","position":2,"name":"功能介绍","item":"https://mineradio.cn/features.html"}]}
+</script>
 </head>
 <body>
 <a class="skip-link" href="#main">跳到主要内容</a>
@@ -46,8 +49,9 @@
       <header class="page-hero dl-hero">
         <p class="crumb"><a href="/">首页</a><span>/</span>功能介绍</p>
         <p class="eyebrow">FEATURES</p>
-        <h1>听见，也看见。</h1>
-        <p class="lead">把搜索、播放与可视化收进同一个播放器。下面是 Mineradio 的核心能力说明。</p>
+        <h1>Mineradio 功能介绍</h1>
+        <p class="lead">听见，也看见。把搜索、播放与可视化收进同一个播放器。下面是 Mineradio 的核心能力、适用场景与能力边界。</p>
+        <p style="margin:10px 0 0;font-size:12.5px;line-height:1.8;color:#8e8e96">最后更新：2026-12-25 · 由 Mineradio 团队维护 · 纠错：<a href="mailto:support@mineradio.cn" style="color:#b9b9c0">support@mineradio.cn</a></p>
         <div class="cta-row" style="margin-top:22px">
           <a class="btn btn-primary" href="/download.html">免费下载</a>
           <a class="btn btn-ghost" href="/changelog.html">查看历史版本</a>
@@ -96,8 +100,8 @@
           </article>
           <article class="feat-card" id="bridge">
             <p class="feat-eye">08 · WEB</p>
-            <h2>网页版 Bridge</h2>
-            <p>浏览器打开即可用。首次访问需安装 Bridge 扩展以接通音源（Chrome / Edge）。适合临时听歌与跨设备试用。</p>
+            <h2>网页版</h2>
+            <p>浏览器打开 mineradio.art 即可使用，无需安装浏览器扩展。受浏览器音频权限与平台授权影响，部分能力以网页版实际表现为准。</p>
           </article>
         </div>
 
@@ -110,13 +114,63 @@
     </section>
 
     <div class="wrap page-body">
+      <section class="prose">
+        <h2>这些能力适合谁</h2>
+        <p>如果你听歌时在意画面、歌词和桌面氛围，并且已经在使用某个音乐平台的个人账号，Mineradio 会比较合适：它把播放、歌单与视觉放在同一个窗口里，减少在多个 App 之间切换。它也适合想先通过网页版试用、再决定是否安装客户端的用户。</p>
+        <p>如果你主要想要音乐下载、批量抓取曲库、绕过平台付费，或者需要专业的本地曲库标签管理，Mineradio 并不适合。它是一款播放器，不是音乐资源工具。</p>
+
+        <h2>功能详解</h2>
+        <h3>账号与本地音乐</h3>
+        <p>在软件内选择对应的音乐平台，使用自己的账号登录后，可以同步个人歌单与收藏。登录在对应平台的页面完成，Mineradio 不保存你的账号密码。你也可以导入本地音乐文件，建立本地歌单，并与平台歌单在同一个播放队列里使用。</p>
+        <p>需要说明的是：曲目能否播放、能播放到什么音质，取决于对应平台及你个人账号的授权情况；Mineradio 不提供音乐内容，也不绕过平台的付费或会员限制。</p>
+
+        <h3>封面粒子与视觉场景</h3>
+        <p>播放时，专辑封面会被拆解为粒子，随节拍与氛围变化；另有 3D 歌单架与流体城市等场景，用同一套视觉语言呈现。它解决的是“听歌时屏幕除了列表没别的东西可看”的问题，让播放器更像一个视觉舞台。</p>
+        <p>可视化对显卡与设备性能有一定要求。低配设备、远程桌面或车机环境，可以关闭或降低可视化，只保留播放、歌单与歌词功能。</p>
+
+        <h3>歌词舞台与桌面歌词</h3>
+        <p>全屏歌词舞台会随播放进度逐行高亮，适合专注听歌；桌面歌词以悬浮窗形式显示，工作或浏览网页时不必反复切回主窗口。歌词是否可用、是否逐字，取决于曲目本身是否提供歌词以及平台接口的返回结果。</p>
+
+        <h3>多端与网页版</h3>
+        <p>客户端覆盖 Windows 10/11、macOS（Apple 芯片与 Intel）、Android 8.0+、鸿蒙，以及 iPhone / iPad 的 TestFlight 测试版。网页版 <a href="https://mineradio.art/" rel="noreferrer" target="_blank">mineradio.art</a> 打开即用，不需要安装浏览器扩展；受浏览器音频权限与平台授权影响，网页版的可用能力以实际表现为准。</p>
+
+        <h3>开源与更新</h3>
+        <p>客户端以 GPL-3.0 开源，无广告、无内购。版本号、修复内容与下载入口以 <a href="https://github.com/XxHuberrr/Mineradio" rel="noreferrer" target="_blank">GitHub 仓库</a>和本站 <a href="/changelog.html">版本记录</a>为准；页面信息如有出入，可通过 support@mineradio.cn 纠错。</p>
+
+        <h2>能力边界与版权说明</h2>
+        <ul>
+          <li>Mineradio 不提供音乐内容，也不提供音乐下载；本站只提供软件介绍与安装包入口。</li>
+          <li>不绕过平台付费、会员或地区限制；可用曲目与音质以平台及个人账号授权为准。</li>
+          <li>歌词、封面与曲目信息的版权归各平台及权利人所有；如有侵权，请联系 support@mineradio.cn。</li>
+          <li>可视化效果依赖设备性能；低配设备建议关闭或降低动态效果后再使用。</li>
+        </ul>
+
+        <h2>常见问题</h2>
+        <h3>网页版需要安装浏览器扩展吗？</h3>
+        <p>不需要。网页版直接打开即可使用；如果遇到浏览器拦截音频播放，请先允许该站点播放声音，或改用客户端。</p>
+
+        <h3>能下载音乐吗？</h3>
+        <p>不能。Mineradio 是播放器，不提供音乐下载、批量抓取或导出功能。</p>
+
+        <h3>登录账号安全吗？</h3>
+        <p>登录在对应音乐平台的页面完成，Mineradio 不保存你的账号密码。具体的数据处理方式见 <a href="/about.html">关于</a><a href="/privacy.html">隐私政策</a>。</p>
+
+        <h3>低配电脑或车机能用吗？</h3>
+        <p>可以。关闭或降低粒子、3D 场景等可视化效果后，播放、歌单与歌词功能仍可使用；车机建议横屏并优先使用大按钮布局。</p>
+
+        <h3>为什么有些歌没有歌词或不能播放？</h3>
+        <p>歌词与播放权限由对应平台和曲目版权决定，不由 Mineradio 控制。可以在平台客户端确认该曲目是否可用，或换用其他已授权曲目。</p>
+      </section>
+
       <section class="dl-related">
         <h2>相关页面</h2>
         <div class="related">
-          <a href="/changelog.html">历史版本</a>
           <a href="/download.html">下载</a>
+          <a href="/install.html">安装指南</a>
+          <a href="/changelog.html">历史版本</a>
+          <a href="/about.html">关于 Mineradio</a>
           <a href="/terms.html">版权与免责</a>
-          <a href="/privacy.html">隐私政策</a>
+          <a href="/about.html">关于</a><a href="/privacy.html">隐私政策</a>
         </div>
       </section>
     </div>
@@ -131,7 +185,7 @@
         <a href="/changelog.html">版本</a>
         <a href="/install.html">安装</a>
         <a href="/terms.html">版权</a>
-        <a href="/privacy.html">隐私</a>
+        <a href="/about.html">关于</a><a href="/privacy.html">隐私</a>
         <span class="foot-mail">联系邮箱：<a href="mailto:support@mineradio.cn">support@mineradio.cn</a></span>
         <a href="https://github.com/XxHuberrr/Mineradio" rel="noreferrer" target="_blank">GitHub</a>
       </div>

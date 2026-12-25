@@ -34,6 +34,9 @@
   "downloadUrl": "https://mineradio.cn/download.html"
 }
 </script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://mineradio.cn/"},{"@type":"ListItem","position":2,"name":"下载","item":"https://mineradio.cn/download.html"}]}
+</script>
 </head>
 <body class="dl-page">
 <a class="skip-link" href="#platforms">跳到下载入口</a>
@@ -71,6 +74,7 @@
         </div>
         <p class="dl-rec-line" id="dlRecLine" hidden></p>
         <p class="dl-trust">开源 GPL-3.0 · 安装遇拦截见 <a href="/install.html">安装指南</a> · 勿装非官方包</p>
+        <p style="margin:10px 0 0;font-size:12.5px;line-height:1.8;color:#8e8e96">最后更新：2026-12-25 · 版本信息以官方发布记录为准 · 纠错：<a href="mailto:support@mineradio.cn" style="color:#b9b9c0">support@mineradio.cn</a></p>
       </header>
     </div>
 
@@ -214,12 +218,65 @@
         </div>
       </section>
 
+      <section class="prose">
+        <h2>版本与系统要求</h2>
+        <table style="width:100%;border-collapse:collapse;font-size:14px;line-height:1.7">
+          <thead>
+            <tr>
+              <th style="text-align:left;padding:10px 12px;border-bottom:1px solid rgba(255,255,255,.14);color:#f5f5f7">平台</th>
+              <th style="text-align:left;padding:10px 12px;border-bottom:1px solid rgba(255,255,255,.14);color:#f5f5f7">版本</th>
+              <th style="text-align:left;padding:10px 12px;border-bottom:1px solid rgba(255,255,255,.14);color:#f5f5f7">系统要求 / 格式</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,.08)">Windows</td><td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,.08)">v2.2.0</td><td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,.08)">Windows 10 / 11 · .exe 安装包</td></tr>
+            <tr><td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,.08)">macOS</td><td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,.08)">v2.2.0</td><td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,.08)">Apple 芯片 / Intel · DMG</td></tr>
+            <tr><td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,.08)">Android</td><td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,.08)">v2.2.0</td><td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,.08)">Android 8.0+ · APK</td></tr>
+            <tr><td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,.08)">鸿蒙</td><td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,.08)">v2.2.2</td><td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,.08)">鸿蒙系统 · 网盘安装包</td></tr>
+            <tr><td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,.08)">iPhone / iPad</td><td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,.08)">TestFlight</td><td style="padding:10px 12px;border-bottom:1px solid rgba(255,255,255,.08)">iOS / iPadOS 17.0+</td></tr>
+            <tr><td style="padding:10px 12px">网页版</td><td style="padding:10px 12px">在线</td><td style="padding:10px 12px">现代浏览器 · 打开 mineradio.art</td></tr>
+          </tbody>
+        </table>
+
+        <h2>下载前请确认</h2>
+        <ul>
+          <li>认准官方域名 <strong>mineradio.cn</strong>；本站不会通过私信、群聊或第三方店铺出售安装包。</li>
+          <li>网盘链接可能要求登录对应网盘账号；如遇限速，可换用同页面的其他官方源。</li>
+          <li>下载前核对页面上的版本号与安装包文件名；不要安装来源不明的“修改版”“破解版”。</li>
+          <li>发现仿冒站点或收费转卖，请把链接发送到 support@mineradio.cn。</li>
+        </ul>
+
+        <h2>下载后建议</h2>
+        <ul>
+          <li>安装前阅读 <a href="/install.html">安装指南</a>，了解 SmartScreen、macOS「已损坏」与 Android 未知来源的处理方式。</li>
+          <li>安装后在客户端「关于」中核对版本号，确认与下载页一致。</li>
+          <li>保留安装包一段时间，方便回滚；旧版本可在 <a href="/changelog.html">历史版本</a>查看说明。</li>
+        </ul>
+
+        <h2>常见下载问题</h2>
+        <h3>网盘打不开或下载很慢怎么办？</h3>
+        <p>先确认链接来自本页，再尝试同页面的其他官方源（夸克 / 百度 / 蓝奏云）。网盘限速由其平台决定，与 Mineradio 无关。</p>
+
+        <h3>为什么没有直接下载链接？</h3>
+        <p>安装包体积较大，目前通过官方网盘分发。若后续提供官方直链或校验值，会在本页更新；请以本页和 GitHub 发布记录为准。</p>
+
+        <h3>下载后如何确认版本？</h3>
+        <p>查看安装包文件名与版本号，安装后在客户端「关于」中核对；两者应与本页版本表一致。</p>
+
+        <h3>安装时被系统拦截怎么办？</h3>
+        <p>Windows SmartScreen、macOS Gatekeeper 与 Android 未知来源都会拦截未签名或新发布的应用，按 <a href="/install.html">安装指南</a>中的步骤处理即可。</p>
+
+        <h3>Mineradio 收费吗？</h3>
+        <p>软件功能免费、开源、无广告、无内购；第三方音乐平台的曲目与音质以对应平台及个人账号授权为准。网盘平台的会员/加速费用由其自行收取。</p>
+      </section>
+
       <section class="dl-related">
         <h2>相关页面</h2>
         <div class="related">
           <a href="/features.html">功能介绍</a>
+          <a href="/about.html">关于 Mineradio</a>
           <a href="/terms.html">版权与免责</a>
-          <a href="/privacy.html">隐私政策</a>
+          <a href="/about.html">关于</a><a href="/privacy.html">隐私政策</a>
           <a href="https://github.com/XxHuberrr/Mineradio" rel="noreferrer" target="_blank">GitHub 源码</a>
         </div>
       </section>
@@ -235,7 +292,7 @@
         <a href="/changelog.html">版本</a>
         <a href="/install.html">安装</a>
         <a href="/terms.html">版权</a>
-        <a href="/privacy.html">隐私</a>
+        <a href="/about.html">关于</a><a href="/privacy.html">隐私</a>
         <span class="foot-mail">联系邮箱：<a href="mailto:support@mineradio.cn">support@mineradio.cn</a></span>
         <a href="https://mineradio.art/" rel="noreferrer" target="_blank">网页版</a>
         <a href="https://github.com/XxHuberrr/Mineradio" rel="noreferrer" target="_blank">GitHub</a>
